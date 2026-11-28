@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the increase my DSA Understandings
 | [0076-minimum-window-substring](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0076-minimum-window-substring/) | Hard |
 | [0128-longest-consecutive-sequence](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0139-word-break](https://github.com/csegeek/My-Leetcode-Solutions/tree/master/0139-word-break) |
+| [0146-lru-cache](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0146-lru-cache/) | Medium |
 | [0229-majority-element-ii](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0229-majority-element-ii/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0904-fruit-into-baskets/) | Medium |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the increase my DSA Understandings
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/csegeek/My-Leetcode-Solutions/tree/master/0002-add-two-numbers) |
+| [0146-lru-cache](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0146-lru-cache/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -342,6 +344,7 @@ A collection of LeetCode questions to ace the increase my DSA Understandings
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0146-lru-cache](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0146-lru-cache/) | Medium |
 | [0901-online-stock-span](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0901-online-stock-span/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -419,4 +422,8 @@ A collection of LeetCode questions to ace the increase my DSA Understandings
 | ------- | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0543-diameter-of-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0146-lru-cache/) | Medium |
 <!---LeetCode Topics End-->

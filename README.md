@@ -192,6 +192,7 @@ A collection of LeetCode questions to ace the increase my DSA Understandings
 | [0144-binary-tree-preorder-traversal](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Matrix
@@ -411,6 +412,7 @@ A collection of LeetCode questions to ace the increase my DSA Understandings
 | [0145-binary-tree-postorder-traversal](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [2236-root-equals-sum-of-children](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/2236-root-equals-sum-of-children/) | Easy |
@@ -428,6 +430,7 @@ A collection of LeetCode questions to ace the increase my DSA Understandings
 | [0145-binary-tree-postorder-traversal](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [2236-root-equals-sum-of-children](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/2236-root-equals-sum-of-children/) | Easy |
@@ -440,4 +443,12 @@ A collection of LeetCode questions to ace the increase my DSA Understandings
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0146-lru-cache/) | Medium |
+## Binary Lifting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+## Lowest Common Ancestor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 <!---LeetCode Topics End-->

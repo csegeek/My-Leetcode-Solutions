@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the increase my DSA Understandings
 | [0146-lru-cache](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0146-lru-cache/) | Medium |
 | [0229-majority-element-ii](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0229-majority-element-ii/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the increase my DSA Understandings
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Matrix
 | Problem Name | Difficulty |
@@ -295,6 +297,7 @@ A collection of LeetCode questions to ace the increase my DSA Understandings
 | [0199-binary-tree-right-side-view](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0322-coin-change](https://github.com/csegeek/My-Leetcode-Solutions/tree/master/0322-coin-change) |
 | [0662-maximum-width-of-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -417,6 +420,7 @@ A collection of LeetCode questions to ace the increase my DSA Understandings
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [2236-root-equals-sum-of-children](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/2236-root-equals-sum-of-children/) | Easy |
 ## Binary Tree
@@ -436,6 +440,7 @@ A collection of LeetCode questions to ace the increase my DSA Understandings
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [2236-root-equals-sum-of-children](https://github.com/csegeek/My-Leetcode-Solutions/tree/main/2236-root-equals-sum-of-children/) | Easy |
 ## DP on Trees
